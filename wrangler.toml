@@ -1,6 +1,8 @@
 name = "r2-manager"
 main = "src/index.js"
 compatibility_date = "2025-04-01"
+preview_urls = false
+workers_dev = false
 
 # ============================================================
 # R2 存储桶配置
