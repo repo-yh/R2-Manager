@@ -269,9 +269,11 @@ const HTML_TEMPLATE = `<!DOCTYPE html>
     display:flex;align-items:center;gap:8px;
     border-bottom:1px solid var(--border-light);
     min-height:40px;width:100%;
+    padding:0 10px;border-radius:6px;
+    transition:background var(--transition),box-shadow var(--transition);
   }
   .file-row:last-child{border-bottom:none}
-  .file-row:hover{background:#fafafa}
+  .file-row:hover{background:#f1f5f9;box-shadow:inset 3px 0 0 var(--primary)}
   .file-row.folder{cursor:pointer}
   .file-row.folder:hover{background:var(--primary-light)}
   .file-row .file-num{
